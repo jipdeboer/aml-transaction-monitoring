@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Data - Transaction Monitoring Project
+data/raw/*
+data/processed/*
+
+# Databricks credentials
+.databrickscfg
