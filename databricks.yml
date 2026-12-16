@@ -1,0 +1,9 @@
+
+bundle:
+  name: aml_transaction_monitoring
+
+targets:
+  dev:
+    mode: development
+    workspace:
+      host: "https://dbc-df628da6-5747.cloud.databricks.com/browse?o=7474651899387168"
