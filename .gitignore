@@ -3,7 +3,6 @@
 # PYTHON - Temporary and compiled files
 # ============================================================
 
-# Python cache files and compiled bytecode
 __pycache__/
 *.py[cod]
 *$py.class
@@ -19,6 +18,7 @@ cython_debug/
 
 # Local Python virtual environments
 .venv/
+.venv-databricks/
 venv/
 env/
 ENV/
@@ -34,6 +34,9 @@ venv.bak/
 # Databricks authentication credentials
 .databrickscfg
 
+# Databricks project configuration
+databricks.yml
+
 # PyPI authentication configuration
 .pypirc
 
@@ -42,20 +45,15 @@ venv.bak/
 # PYTHON DEPENDENCIES AND PACKAGE MANAGEMENT
 # ============================================================
 
-# Local package manager configuration
 .pdm-python
 .pdm-build/
 __pypackages__/
-
-# Keep requirements.txt and dependency lockfiles in Git
-# so dependencies can be reproduced by other developers.
 
 
 # ============================================================
 # BUILD, DISTRIBUTION AND INSTALLATION FILES
 # ============================================================
 
-# Generated Python packages and build artifacts
 build/
 dist/
 downloads/
@@ -71,7 +69,7 @@ develop-eggs/
 MANIFEST
 .Python
 
-# PyInstaller generated files
+# PyInstaller
 *.manifest
 *.spec
 
@@ -84,7 +82,6 @@ pip-delete-this-directory.txt
 # TESTING, CODE QUALITY AND COVERAGE
 # ============================================================
 
-# Test results and temporary test environments
 .pytest_cache/
 .tox/
 .nox/
@@ -100,7 +97,6 @@ nosetests.xml
 *.lcov
 cover/
 
-# Python type checking and linting caches
 .mypy_cache/
 .dmypy.json
 dmypy.json
@@ -113,10 +109,7 @@ dmypy.json
 # JUPYTER NOTEBOOKS AND INTERACTIVE PYTHON
 # ============================================================
 
-# Automatically generated Jupyter checkpoints
 .ipynb_checkpoints/
-
-# Local IPython configuration and history
 profile_default/
 ipython_config.py
 
@@ -125,13 +118,10 @@ ipython_config.py
 # DATA - TRANSACTION MONITORING PROJECT
 # ============================================================
 
-# Raw transaction data (excluded to avoid committing datasets)
 data/raw/*
-
-# Processed transaction data (excluded from version control)
 data/processed/*
 
-# Keep empty data directories in Git using .gitkeep files
+# Keep empty data directories in Git
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 
@@ -140,7 +130,6 @@ data/processed/*
 # DATABRICKS AND APACHE SPARK
 # ============================================================
 
-# Temporary Spark and Databricks files
 .sparkStaging/
 metastore_db/
 derby.log/
@@ -150,10 +139,7 @@ derby.log/
 # MACHINE LEARNING AND MLFLOW
 # ============================================================
 
-# Locally stored MLflow experiment runs
 mlruns/
-
-# Generated model files and artifacts
 artifacts/
 *.pkl
 *.model
@@ -163,22 +149,17 @@ artifacts/
 # DATABASES AND LOCAL SERVICES
 # ============================================================
 
-# Local SQLite database files
 *.sqlite
 *.sqlite3
 db.sqlite3-journal
 
-# Redis temporary files
 *.rdb
 *.aof
-
-# RabbitMQ and ActiveMQ local data
 mnesia/
 rabbitmq/
 rabbitmq-data/
 activemq-data/
 
-# Local service and process files
 celerybeat-schedule*
 celerybeat.pid
 *.pid
@@ -188,17 +169,11 @@ celerybeat.pid
 # FRAMEWORKS AND DOCUMENTATION
 # ============================================================
 
-# Django local configuration
 local_settings.py
-
-# Flask local files
 instance/
 .webassets-cache
-
-# Scrapy temporary files
 .scrapy
 
-# Generated documentation and build output
 docs/_build/
 .pybuilder/
 target/
@@ -209,20 +184,11 @@ site/
 # IDE AND CODE EDITORS
 # ============================================================
 
-# VS Code local workspace settings
 .vscode/
-
-# Temporary Code Runner files
 tempCodeRunnerFile.py
-
-# JetBrains IDE settings
 .idea/
-
-# Spyder project settings
 .spyderproject
 .spyproject
-
-# Rope project settings
 .ropeproject
 
 
@@ -230,15 +196,10 @@ tempCodeRunnerFile.py
 # OTHER PYTHON TOOLS
 # ============================================================
 
-# Abstra local configuration
 .abstra/
-
-# Marimo generated files
 marimo/_static/
 marimo/_lsp/
 __marimo__/
-
-# Streamlit secrets and credentials
 .streamlit/secrets.toml
 
 
@@ -246,9 +207,6 @@ __marimo__/
 # OPERATING SYSTEM
 # ============================================================
 
-# macOS temporary files
 .DS_Store
-
-# Windows temporary files
 Thumbs.db
 Desktop.ini
